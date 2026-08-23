@@ -32,9 +32,15 @@
   </url>
   <url>
     <loc>https://becomingdailyapp.com/blog.html</loc>
-    <lastmod>2026-03-21</lastmod>
+    <lastmod>2026-08-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://becomingdailyapp.com/blog/affirmations-for-stress-relief.html</loc>
+    <lastmod>2026-08-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
   </url>
   <url>
     <loc>https://becomingdailyapp.com/blog/why-becoming-is-free-and-ad-free.html</loc>

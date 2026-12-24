@@ -47,6 +47,12 @@ class MyQuotesTests(unittest.TestCase):
                         self.assertTrue((ROOT / url.path).is_file())
                 self.assertEqual(local, {"support.html", "privacy.html", "styles.css", "icon.png"})
 
+    def test_analytics_consent_and_feedback(self):
+        text = " ".join(Page("privacy.html").text)
+        for phrase in ("Privacy & Analytics → Share analytics", "off by default",
+                       "turn it off at any time", "separate random ID", "Earlier test builds"):
+            self.assertIn(phrase, text)
+
     def test_policy_discloses_data_flows(self):
         text = " ".join(Page("privacy.html").text)
         for term in ("Privacy Policy", "PostHog", "installation identifier", "feedback",
